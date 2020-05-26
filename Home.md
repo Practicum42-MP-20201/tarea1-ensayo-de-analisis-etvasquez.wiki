@@ -1,4 +1,4 @@
-### Película relacionada
+### Película vista
 Contagio
 ### ¿Cómo desde mi trabajo de titulación puedo aportar en mejorar una situación?
 El uso de la tecnología se ha vuelto esencial para mantenernos conectados, como seres racionales necesitamos mantenernos al día con todas las novedades que suceden en nuestro país y en el mundo.

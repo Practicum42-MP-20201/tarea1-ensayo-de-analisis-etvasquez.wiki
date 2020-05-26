@@ -1,3 +1,5 @@
+### Película relacionada
+Contagio
 ### ¿Cómo desde mi trabajo de titulación puedo aportar en mejorar una situación?
 El uso de la tecnología se ha vuelto esencial para mantenernos conectados, como seres racionales necesitamos mantenernos al día con todas las novedades que suceden en nuestro país y en el mundo.
 Al mantener a las personas informadas se genera caos, ya que al no contar con fuentes oficiales encargadas de difundir las novedades que transitan en el día a día, sean estas positivas o negativas, hace que cualquier noticia sea creíble.
